@@ -12,7 +12,6 @@ The staging client is a C#-based library designed for developers to be able to a
 The implementation of staging algorithms is completely data-driven.  In other words, the logic to build data entry screens and to stage cases is completely contained within the schema and tables files.
 
 A Java version of this library is available at https://github.com/imsweb/staging-client-java.
-
 A C++ version of this library is available at https://github.com/imsweb/staging-client-cpp.
 
 
