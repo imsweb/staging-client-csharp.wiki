@@ -14,7 +14,6 @@ The implementation of staging algorithms is completely data-driven.  In other wo
 A Java version of this library is available at https://github.com/imsweb/staging-client-java.
 A C++ version of this library is available at https://github.com/imsweb/staging-client-cpp.
 
-
 The staging logic is also available through a REST API at https://api.seer.cancer.gov.  
 
 The Java and C++ libraries as well as the REST API share the same data and logic.
