@@ -106,7 +106,7 @@ In this example, `site` is `C161` and `hist` is `8000`.
 
 The next step in staging is to determine which schema should be used.  The schemas can be thought of as set of instructions to
 stage.  Each can have their own inputs and rules.  Each schema defines a table used for schema selection, for example the
-[Stomach](https://github.com/imsweb/staging-client-csharp/blob/master/src/main/resources/algorithms/cs/02.05.50/schemas/stomach.json)
+[Stomach](https://github.com/imsweb/staging-client-csharp/blob/master/TNMStagingCSharp/Resources/Algorithms/CS/02.05.50/schemas/stomach.json)
 schema defines the following selection table:
 
 ```json
@@ -148,7 +148,7 @@ schema is found so processing continues on that schema.
 Once the schema is found, year of dignosis is validated.  The values for that are determined by the input definition in the
 schema.  If the year of diagnosis is not valid, then staging stops with a result of `Result.FAILED_INVALID_YEAR_DX`.
 
-In the [Stomach](https://github.com/imsweb/staging-client-csharp/blob/master/src/main/resources/algorithms/cs/02.05.50/schemas/stomach.json)
+In the [Stomach](https://github.com/imsweb/staging-client-csharp/blob/master/TNMStagingCSharp/Resources/Algorithms/CS/02.05.50/schemas/stomach.json)
 schema, here is the definition of the year of diagnosis:
 
 ```json
@@ -229,7 +229,7 @@ public enum Type {
 The next step is that all supplied inputs in the context are trimmed or trailing space.  There is no difference in processing
 between "", "&nbsp;", or "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;".  All will be evaluated as "".
 
-As this stage, all the inputs in the selected [Stomach](https://github.com/imsweb/staging-client-csharp/blob/master/src/main/resources/algorithms/cs/02.05.50/schemas/stomach.json)
+As this stage, all the inputs in the selected [Stomach](https://github.com/imsweb/staging-client-csharp/blob/master/TNMStagingCSharp/Resources/Algorithms/CS/02.05.50/schemas/stomach.json)
 schema are iterated over and the following steps are taken for each one:
 
 1. If the input was not supplied in the context, add that key to the context.  For example:
@@ -338,7 +338,7 @@ was `{{ctx_alg_version}}` then it would use the value in the context at that key
 is a special context variable that is available for all runs.
 
 Here is a partial example of the `outputs` definition for the
-[Stomach](https://github.com/imsweb/staging-client-csharp/blob/master/resources/algorithms/cs/02.05.50/schemas/stomach.json)
+[Stomach](https://github.com/imsweb/staging-client-csharp/blob/master/TNMStagingCSharp/Resources/Algorithms/CS/02.05.50/schemas/stomach.json)
 schema :
 
 ```json
@@ -359,7 +359,7 @@ After the `outputs` keys are added, any keys defined in the `initial_context` ar
 ]
 ```
 
-For the [Stomach](https://github.com/imsweb/staging-client-csharp/blob/master/resources/algorithms/cs/02.05.50/schemas/stomach.json)
+For the [Stomach](https://github.com/imsweb/staging-client-csharp/blob/master/TNMStagingCSharp/Resources/Algorithms/CS/02.05.50/schemas/stomach.json)
 schema, two keys will be added to the context:  `schema_number` and `csver_derived`.
 
 ### Process Mappings
@@ -367,7 +367,7 @@ schema, two keys will be added to the context:  `schema_number` and `csver_deriv
 The next step is to process each "mapping".  A mapping represents a list of tables to be processed with the purpose of adding
 output to the context.
 
-Here is a mapping from the [Stomach](https://github.com/imsweb/staging-client-csharp/blob/master/resources/algorithms/cs/02.05.50/schemas/stomach.json)
+Here is a mapping from the [Stomach](https://github.com/imsweb/staging-client-csharp/blob/master/TNMStagingCSharp/Resources/Algorithms/CS/02.05.50/schemas/stomach.json)
 schema:
 
 ```json
