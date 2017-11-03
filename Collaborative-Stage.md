@@ -23,5 +23,8 @@ _STAGING = TNMStagingCSharp.Src.Staging.Staging.getInstance(provider);
 To use the Collaborative Stage algorithm (in separate files) use the `CsDataProvider`. This option requires that you have the Algorithm files (JSON) in a directory named Algorithms\CS.
 
 ```csharp
-TNMStagingCSharp.Src.Staging.Staging.getInstance(CsDataProvider.getInstance(CsVersion.v020550));
+using TNMStagingCSharp.Src.Staging.CS;
+
+TNMStagingCSharp.Src.Staging.Staging _STAGING;
+_STAGING = TNMStagingCSharp.Src.Staging.Staging.getInstance(CsDataProvider.getInstance(CsVersion.v020550));
 ```
