@@ -4,7 +4,23 @@ Versions supported:
 
 - 02.05.50 (originally released October 2013)
 
-To use the Collaborative Stage algorithm use the `CsDataProvider`.
+
+
+To use the Collaborative Stage algorithm (in a single zip file) use the `ExternalStagingFileDataProvider`. This option allows you to use a single zip file containing the entire CS algorithm.
+
+```csharp
+using System.IO;
+using TNMStagingCSharp.Src.Staging;
+
+TNMStagingCSharp.Src.Staging.Staging _STAGING;
+FileStream SourceStream = File.Open("CS_02_05_50.zip", FileMode.Open);
+ExternalStagingFileDataProvider provider = new ExternalStagingFileDataProvider(SourceStream);
+
+_STAGING = TNMStagingCSharp.Src.Staging.Staging.getInstance(provider);
+```
+
+
+To use the Collaborative Stage algorithm (in separate files) use the `CsDataProvider`. This option requires that you have the Algorithm files (JSON) in a directory named Algorithms\CS.
 
 ```csharp
 TNMStagingCSharp.Src.Staging.Staging.getInstance(CsDataProvider.getInstance(CsVersion.v020550));
