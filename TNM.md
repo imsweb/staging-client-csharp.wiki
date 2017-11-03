@@ -14,8 +14,26 @@ Versions supported:
 
 - 1.5 (released November 2017)
 
-To use the TNM algorithm use the `TnmDataProvider`.
+
+To use the TNM algorithm (in a single zip file) use the `ExternalStagingFileDataProvider`. This option allows you to use a single zip file containing the entire TNM algorithm.
 
 ```csharp
-TNMStagingCSharp.Src.Staging.Staging.getInstance(TnmDataProvider.getInstance(TnmVersion.v1_5));
+using System.IO;
+using TNMStagingCSharp.Src.Staging;
+
+TNMStagingCSharp.Src.Staging.Staging _STAGING;
+FileStream SourceStream = File.Open("TNM_15.zip", FileMode.Open);
+ExternalStagingFileDataProvider provider = new ExternalStagingFileDataProvider(SourceStream);
+
+_STAGING = TNMStagingCSharp.Src.Staging.Staging.getInstance(provider);
+```
+
+
+To use the TNM algorithm (in separate files) use the `TnmDataProvider`. This option requires that you have the Algorithm files (JSON) in a directory named Algorithms\TNM.
+
+```csharp
+using TNMStagingCSharp.Src.Staging.TNM;
+
+TNMStagingCSharp.Src.Staging.Staging _STAGING;
+_STAGING = TNMStagingCSharp.Src.Staging.Staging.getInstance(TnmDataProvider.getInstance(TnmVersion.v1_5));
 ```
