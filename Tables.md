@@ -56,14 +56,42 @@ context and match is against the cell in the row.
 
 INPUT cell values support range, multiple values, and variable references.
 
-|Input     |Description                                          |
-|----------|-----------------------------------------------------|
-|""        | Matches an empty string or missing value (not contained in context).                            |
-|"*"       | Matches any value                                   |
-|"01"      | Matches the single value of 01                      |
-|"01,05,98"| Matches any of the 3 values listed                  |
-|"01,90-98"| Matches 01 or any value between 90 and 98 inclusive |
-|{{key1}}  | Matches the value of "key1" in the context          |
+#### Ranges
+
+Ranges are handled differently based on whether the upper and lower values are numbers or strings. They are considered numbers if they represent an integer or a floating point value.
+
+For example these are considered numbers:
+
+"20"  
+"20.1"  
+"-20"  
+"-20.1"  
+
+These are not considered numbers:
+
+"A"  
+"A20"  
+"1.1.1"  
+"1+1"  
+
+If the upper and lower values are strings, they are matched using string comparison. In those cases, it only makes sense if the length of the upper and lower values are the same.
+
+If the upper and lower values are numbers, they are matched using numeric comparison. The value that is being tested also needs to evaluate as a number.
+
+#### Examples
+
+
+|Input      |Description                                          |
+|-----------|-----------------------------------------------------|
+|""         | Matches an empty string or missing value (not contained in context).                            |
+|"*"        | Matches any value                                   |
+|"01"       | Matches the single value of 01                      |
+|"01,05,98" | Matches any of the 3 values listed                  |
+|"01,90-98" | Matches 01 or any value between 90 and 98 inclusive |
+|"0.1-999.1"| Matches any number between 0.1 and 999.1 inclusive  |
+|"01-999"   | Matches any number between 01 and 999 inclusive     |
+|"A01-A999" | Matches any string between A01 and A999 inclusive   |
+|{{key1}}   | Matches the value of "key1" in the context          |
 
 As soon as a row is found which all INPUT columns match the context, then a match is considered found and the endpoints get
 evaluated.
