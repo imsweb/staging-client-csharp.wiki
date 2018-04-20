@@ -16,6 +16,26 @@ Versions supported:
 
 * 1.1 (released April 2018)
 
-To use the EOD algorithm use the `EodDataProvider`.
 
-`Staging.getInstance(EodDataProvider.getInstance());`
+To use the EOD algorithm (in a single zip file) use the ExternalStagingFileDataProvider. This option allows you to use a single zip file containing the entire EOD algorithm.
+
+```csharp
+using System.IO;
+using TNMStagingCSharp.Src.Staging;
+
+TNMStagingCSharp.Src.Staging.Staging _STAGING;
+FileStream SourceStream = File.Open("EOD_Public_11.zip", FileMode.Open);
+ExternalStagingFileDataProvider provider = new ExternalStagingFileDataProvider(SourceStream);
+
+_STAGING = TnmStagingCSharp.Src.Staging.Staging.getInstance(provider);
+```
+
+To use the EOD algorithm (in separate files) use the EodDataProvider. This option requires that you have the Algorithm files (JSON) in a directory named Algorithms\EOD_public.
+
+```csharp
+using TNMStagingCSharp.Src.Staging.Eod;
+
+TNMStagingCSharp.Src.Staging.Staging _STAGING;
+_STAGING = TNMStagingCSharp.Src.Staging.Staging.getInstance(EodDataProvider.getInstance(EodVersion.v1_1));
+```
+
