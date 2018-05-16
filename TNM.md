@@ -12,7 +12,7 @@ NCI will be developing SEER Summary Stage 2017, which will be effective for diag
 
 Versions supported:
 
-- 1.7 (released April 2018)
+- 1.8 (released May 2018)
 
 
 To use the TNM algorithm (in a single zip file) use the `ExternalStagingFileDataProvider`. This option allows you to use a single zip file containing the entire TNM algorithm.
@@ -22,7 +22,7 @@ using System.IO;
 using TNMStagingCSharp.Src.Staging;
 
 TNMStagingCSharp.Src.Staging.Staging _STAGING;
-FileStream SourceStream = File.Open("TNM_16.zip", FileMode.Open);
+FileStream SourceStream = File.Open("TNM_18.zip", FileMode.Open);
 ExternalStagingFileDataProvider provider = new ExternalStagingFileDataProvider(SourceStream);
 
 _STAGING = TNMStagingCSharp.Src.Staging.Staging.getInstance(provider);
@@ -35,5 +35,5 @@ To use the TNM algorithm (in separate files) use the `TnmDataProvider`. This opt
 using TNMStagingCSharp.Src.Staging.TNM;
 
 TNMStagingCSharp.Src.Staging.Staging _STAGING;
-_STAGING = TNMStagingCSharp.Src.Staging.Staging.getInstance(TnmDataProvider.getInstance(TnmVersion.v1_6));
+_STAGING = TNMStagingCSharp.Src.Staging.Staging.getInstance(TnmDataProvider.getInstance(TnmVersion.v1_8));
 ```
