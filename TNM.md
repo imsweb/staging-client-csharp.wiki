@@ -12,7 +12,7 @@ NCI will be developing SEER Summary Stage 2017, which will be effective for diag
 
 Versions supported:
 
-- 1.8 (released May 2018)
+- 1.9 (released June 2018)
 
 
 To use the TNM algorithm (in a single zip file) use the `ExternalStagingFileDataProvider`. This option allows you to use a single zip file containing the entire TNM algorithm.
