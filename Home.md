@@ -11,7 +11,7 @@ The staging client is a C#-based library designed for developers to be able to a
 
 The implementation of staging algorithms is completely data-driven.  In other words, the logic to build data entry screens and to stage cases is completely contained within the schema and tables files.
 
-To use the library, you will need the staging algorithm data files. You can find these in the source code in the TNMStagingCSharp\Resources\Algorithms directory. An easier way is to download the entire algorithm in a zip file and have the library use that. With each release of the library we are providing files such as CS_02_05_50.zip, TNM_19.zip, and Eod_Public_13.zip which include the complete algorithm. There are examples in the Wiki ([CS](https://github.com/imsweb/staging-client-csharp/wiki/Collaborative-Stage), [TNM](https://github.com/imsweb/staging-client-csharp/wiki/TNM), and [EOD](https://github.com/imsweb/staging-client-csharp/wiki/EOD)) on how to load these files.
+To use the library, you will need the staging algorithm data files. You can find these in the source code in the TNMStagingCSharp\Resources\Algorithms directory. An easier way is to download the entire algorithm in a zip file and have the library use that. With each release of the library we are providing files such as CS_02_05_50.zip, TNM_19.zip, and Eod_Public_14.zip which include the complete algorithm. There are examples in the Wiki ([CS](https://github.com/imsweb/staging-client-csharp/wiki/Collaborative-Stage), [TNM](https://github.com/imsweb/staging-client-csharp/wiki/TNM), and [EOD](https://github.com/imsweb/staging-client-csharp/wiki/EOD)) on how to load these files.
 
 A Java version of this library is available at https://github.com/imsweb/staging-client-java.
 
