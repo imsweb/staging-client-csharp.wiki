@@ -14,7 +14,7 @@ All of the standard setting organizations will collect the predictive and progno
 
 Versions supported:
 
-* 1.5 (released February 2019)
+* 1.6 (released April 2019)
 
 
 To use the EOD algorithm (in a single zip file) use the ExternalStagingFileDataProvider. This option allows you to use a single zip file containing the entire EOD algorithm.
@@ -24,7 +24,7 @@ using System.IO;
 using TNMStagingCSharp.Src.Staging;
 
 TNMStagingCSharp.Src.Staging.Staging _STAGING;
-FileStream SourceStream = File.Open("EOD_Public_15.zip", FileMode.Open);
+FileStream SourceStream = File.Open("EOD_Public_16.zip", FileMode.Open);
 ExternalStagingFileDataProvider provider = new ExternalStagingFileDataProvider(SourceStream);
 
 _STAGING = TnmStagingCSharp.Src.Staging.Staging.getInstance(provider);
