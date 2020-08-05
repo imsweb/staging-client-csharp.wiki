@@ -5,6 +5,7 @@
 - [[Collaborative Stage]]
 - [[TNM]]
 - [[EOD]]
+  - [[EOD 2.0 Review and Conversion]]
 
 **Getting Started**
 
