@@ -6,6 +6,7 @@
 - [[TNM]]
 - [[EOD]]
   - [[EOD 2.0 Review and Conversion]]
+  - [[EOD v2.1 Changes]]
 
 **Getting Started**
 
