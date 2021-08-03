@@ -1,4 +1,4 @@
-A `StagingTable` represents the building blocks of the staging instructions specified in a `StagingSchema`. Tables are used to define schema selection criteria, input validation and staging logic. A `StagingTable` includes the following information:
+A `ITable` represents the building blocks of the staging instructions specified in a `Schema`. Tables are used to define schema selection criteria, input validation and staging logic. A `ITable` includes the following information:
 
 - table identifier (i.e. "ajcc7_stage")
 - algorithm identifier (i.e. "cs")
@@ -25,7 +25,7 @@ HashSet<String> tableIds = staging.getInvolvedTables("prostate");
 To get a single table by identifer,
 
 ```csharp
-StagingTable table = staging.getTable("ajcc7_stage");
+ITable table = staging.getTable("ajcc7_stage");
 ```
 
 ### Internal structure
@@ -51,7 +51,7 @@ Tables have 3 different types of columns:
 ### Finding a matching row
 
 Matching a row uses the supplied context to match against all INPUT columns.  Each row is processed in order.  For each row,
-interate over all INPUT cells.  Each INPUT column defines a `key` in its `definition`.  Use that key to get a value from the
+iterate over all INPUT cells.  Each INPUT column defines a `key` in its `definition`.  Use that key to get a value from the
 context and match is against the cell in the row.
 
 INPUT cell values support range, multiple values, and variable references.
