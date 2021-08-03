@@ -7,6 +7,7 @@
 - [[EOD]]
   - [[EOD 2.0 Review and Conversion]]
   - [[EOD v2.1 Changes]]
+  - [EOD 2.1 Review and Conversion](https://github.com/imsweb/staging-algorithm-eod-public/wiki/EOD-2.1-Review-and-Conversion)
 
 **Getting Started**
 
