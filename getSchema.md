@@ -1,12 +1,12 @@
 #### API
 
 ```csharp
-public StagingSchema getSchema(String id)
+public Schema getSchema(String id)
 ```
 
 #### Description
 
-Get a `StagingSchema` based on schema identifier.
+Get a `Schema` based on schema identifier.
 
 #### Examples
 
