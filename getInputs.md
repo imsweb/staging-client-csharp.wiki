@@ -1,8 +1,8 @@
 #### API
 
 ```csharp
-public HashSet<String> getInputs(StagingSchema schema)
-public HashSet<String> getInputs(StagingSchema schema, Dictionary<String, String> context)
+public HashSet<String> getInputs(Schema schema)
+public HashSet<String> getInputs(Schema schema, Dictionary<String, String> context)
 ```
 
 #### Description
