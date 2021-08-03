@@ -1,12 +1,12 @@
 #### API
 
 ```csharp
-public StagingTable getTable(String id)
+public ITable getTable(String id)
 ```
 
 #### Description
 
-Get a `StagingTable` based on table identifier.
+Get a `ITable` based on table identifier.
 
 #### Examples
 
