@@ -14,7 +14,7 @@ All of the standard setting organizations will collect the predictive and progno
 
 Versions supported:
 
-* 2.0 (released July 2020)
+* 2.1 (released August 2021)
 
 
 To use the EOD algorithm (in a single zip file) use the ExternalStagingFileDataProvider. This option allows you to use a single zip file containing the entire EOD algorithm.
