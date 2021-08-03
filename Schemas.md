@@ -1,4 +1,4 @@
-A `StagingSchema` represents sets of specific staging instructions. Determining the schema to use for staging is based on primary site, histology and sometimes additional discrimator values. A `StagingSchema` includes the following information:
+A `Schema` represents sets of specific staging instructions. Determining the schema to use for staging is based on primary site, histology and sometimes additional discrimator values. A `Schema` includes the following information:
 
 - schema identifier (i.e. "prostate")
 - algorithm identifier (i.e. "cs")
@@ -23,7 +23,7 @@ HashSet<String> schemaIds = staging.getSchemaIds();
 To get a single schema by identifer,
 
 ```csharp
-StagingSchema schema = staging.getSchema("prostate");
+Schema schema = staging.getSchema("prostate");
 ```
 
 ### Internal structure
