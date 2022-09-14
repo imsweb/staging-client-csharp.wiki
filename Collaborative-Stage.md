@@ -9,7 +9,7 @@ using System.IO;
 using TNMStagingCSharp.Src.Staging;
 
 TNMStagingCSharp.Src.Staging.Staging _STAGING;
-FileStream SourceStream = File.Open("CS_02_05_50.zip", FileMode.Open);
+FileStream SourceStream = File.Open("cs-02.05.50.zip", FileMode.Open);
 ExternalStagingFileDataProvider provider = new ExternalStagingFileDataProvider(SourceStream);
 
 _STAGING = TNMStagingCSharp.Src.Staging.Staging.getInstance(provider);
