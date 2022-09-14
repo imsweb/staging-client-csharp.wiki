@@ -18,7 +18,7 @@ using System.IO;
 using TNMStagingCSharp.Src.Staging;
 
 TNMStagingCSharp.Src.Staging.Staging _STAGING;
-FileStream SourceStream = File.Open("TNM_19.zip", FileMode.Open);
+FileStream SourceStream = File.Open("tnm-2.0.zip", FileMode.Open);
 ExternalStagingFileDataProvider provider = new ExternalStagingFileDataProvider(SourceStream);
 
 _STAGING = TNMStagingCSharp.Src.Staging.Staging.getInstance(provider);
