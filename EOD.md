@@ -20,7 +20,7 @@ using System.IO;
 using TNMStagingCSharp.Src.Staging;
 
 TNMStagingCSharp.Src.Staging.Staging _STAGING;
-FileStream SourceStream = File.Open("EOD_Public_16.zip", FileMode.Open);
+FileStream SourceStream = File.Open("eod_public-3.0.zip", FileMode.Open);
 ExternalStagingFileDataProvider provider = new ExternalStagingFileDataProvider(SourceStream);
 
 _STAGING = TnmStagingCSharp.Src.Staging.Staging.getInstance(provider);
