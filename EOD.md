@@ -12,10 +12,6 @@ For cancer cases diagnosed January 1, 2018 and later, the NCI SEER program will 
 
 All of the standard setting organizations will collect the predictive and prognostic factors through Site Specific Data Items (SSDIs). Unlike the SSFs, these data items have formats and code structures specific to the data item.
 
-Versions supported:
-
-* 2.1 (released August 2021)
-
 
 To use the EOD algorithm (in a single zip file) use the ExternalStagingFileDataProvider. This option allows you to use a single zip file containing the entire EOD algorithm.
 
