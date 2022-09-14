@@ -10,10 +10,6 @@ In 2016, SEER Summary Stage 2000 will continue to be used. For those schemas and
 
 NCI will be developing SEER Summary Stage 2017, which will be effective for diagnosis year 2017. In preparation for SEER Summary Stage 2017, three data fields have been defined, SEER Primary Tumor, SEER Regional Nodes and SEER Mets. Some work has been done to define these fields, but they do NOT apply in 2016 and should be ignored. Do not utilize these fields for data collection in 2016. Only use the SEER Summary Stage 2000 directly coded field.
 
-Versions supported:
-
-- 1.9 (released June 2018)
-
 
 To use the TNM algorithm (in a single zip file) use the `ExternalStagingFileDataProvider`. This option allows you to use a single zip file containing the entire TNM algorithm.
 
