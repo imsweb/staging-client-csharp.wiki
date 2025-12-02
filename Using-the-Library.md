@@ -1,11 +1,11 @@
-Everything starts with getting an instance of the `Staging` object.  There are `DataProvider` objects for each staging algorithm and version.  The `Staging` object is thread safe and cached so subsequent calls to `Staging.getInstance()` will return the same object.
+Everything starts with getting an instance of the `Staging` object.  Algorithms are external .ZIP files that are included in each release page. Download the file and initialize the `Staging` instance like this:
 
-For example, to get an instance of the Collaborative Staging algorithm
-
+## Load from String representing a full path
 ```csharp
-TNMStagingCSharp.Src.Staging.Staging.getInstance(CsDataProvider.getInstance(CsVersion.v020550));
+TNMStagingCSharp.Src.Staging.Staging staging = TNMStagingCSharp.Src.Staging.Staging.getInstance("C:/path/to/algorithm/cs.02.05.50.zip");
 ```
-
+   
+    
 The staging entity supports the following APIs:
 
 | API | Description          |
